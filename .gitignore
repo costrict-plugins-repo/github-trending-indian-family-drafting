@@ -1,0 +1,55 @@
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Real case files — NEVER commit any client-derived material
+EXAMPLES/raw/
+EXAMPLES/*-decoded*
+EXAMPLES/*-real*
+*.real
+*-redacted-from-real-*
+
+# Build records and provenance notes — these stay local-only
+docs/BUILD_PLAN*.md
+docs/BUILD_NOTES*.md
+docs/build-log*.md
+_private*/
+_internal*/
+
+# Drafts in progress (these belong in user's case folder, not the plugin)
+draft-v*.docx
+draft-v*.md
+final-draft.docx
+final-draft.md
+case-facts.md
+case-facts.docx
+verification-report.md
+verification-report.docx
+opposing-notes.md
+opposing-notes.docx
+format-shell.md
+format-shell.docx
+annexure-candidates.md
+annexure-candidates.docx
+missing-laws.md
+missing-laws.docx
+family-config.md
+facts/
+laws/
+
+# Python (if any helper scripts)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node (if any)
+node_modules/
+
+# Local Claude config
+.claude/local/
